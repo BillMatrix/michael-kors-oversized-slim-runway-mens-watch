@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Kors Oversized Slim Runway Men's Watch</title>
+    <style>
+        :root {
+            --primary-color: #000;
+            --secondary-color: #333;
+            --accent-color: #d4af37;
+            --light-color: #f8f8f8;
+            --dark-color: #222;
+            --font-main: 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-main);
+            line-height: 1.6;
+            color: var(--secondary-color);
+            background-color: white;
+        }
+        
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+        
+        .hero {
+            background-color: var(--light-color);
+            padding: 3rem 0;
+        }
+        
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 2rem;
+        }
+        
+        .product-gallery {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .main-image {
+            width: 100%;
+            height: auto;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .thumbnail-container {
+            display: flex;
+            gap: 0.5rem;
+            overflow-x: auto;
+            padding-bottom: 0.5rem;
+        }
+        
+        .thumbnail {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .thumbnail:hover {
+            transform: scale(1.1);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+        
+        .product-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .product-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+        
+        .product-price {
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .original-price {
+            text-decoration: line-through;
+            color: #888;
+            font-size: 1.2rem;
+        }
+        
+        .rating {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .stars {
+            color: var(--accent-color);
+            margin-right: 0.5rem;
+        }
+        
+        .product-description {
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-list {
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-list li {
+            margin-bottom: 0.5rem;
+            list-style-type: none;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--dark-color);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background-color: white;
+            color: var(--primary-color);
+            border: 1px solid var(--primary-color);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--light-color);
+            transform: translateY(-2px);
+        }
+        
+        .color-options {
+            margin-bottom: 1.5rem;
+        }
+        
+        .color-title {
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        
+        .color-selector {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .color-option {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        
+        .color-option:hover, .color-option.selected {
+            transform: scale(1.1);
+            border-color: var(--accent-color);
+        }
+        
+        .black {
+            background-color: black;
+        }
+        
+        .gold {
+            background-color: #d4af37;
+        }
+        
+        .silver {
+            background-color: #c0c0c0;
+        }
+        
+        .gunmetal {
+            background-color: #2a3439;
+        }
+        
+        .features-section {
+            padding: 3rem 0;
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            color: var(--dark-color);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            background-color: var(--light-color);
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+        
+        .feature-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark-color);
+        }
+        
+        .reviews-section {
+            padding: 3rem 0;
+            background-color: var(--light-color);
+        }
+        
+        .review-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .overall-rating {
+            text-align: center;
+        }
+        
+        .rating-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--dark-color);
+        }
+        
+        .rating-chart {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .rating-bar {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .rating-label {
+            width: 60px;
+        }
+        
+        .rating-progress {
+            flex: 1;
+            height: 10px;
+            background-color: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .rating-fill {
+            height: 100%;
+            background-color: var(--accent-color);
+        }
+        
+        .rating-percent {
+            width: 40px;
+            text-align: right;
+            font-size: 0.9rem;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .review-card {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .reviewer-name {
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .review-date {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .review-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-link {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-link:hover {
+            color: var(--accent-color);
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            nav ul {
+                justify-content: center;
+            }
+            
+            .hero-content {
+                flex-direction: column;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">MICHAEL KORS</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Watches</a></li>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="product-gallery">
+                <img src="https://m.media-amazon.com/images/I/71-32BOYPrL._AC_SL1500.jpg" alt="Michael Kors Oversized Slim Runway Men's Watch" class="main-image" id="mainImage">
+                <div class="thumbnail-container">
+                    <img src="https://m.media-amazon.com/images/I/71-32BOYPrL._AC_SL1500.jpg" alt="Michael Kors Watch Front View" class="thumbnail" onclick="changeImage(this.src)">
+                    <img src="https://m.media-amazon.com/images/I/31cMo88IO2L._AC_SL1500.jpg" alt="Michael Kors Watch Side View" class="thumbnail" onclick="changeImage(this.src)">
+                    <img src="https://m.media-amazon.com/images/I/21ZZ2fWg5eL._AC_SL1500.jpg" alt="Michael Kors Watch Close Up" class="thumbnail" onclick="changeImage(this.src)">
+                    <img src="https://m.media-amazon.com/images/I/41DFpvZXogL._AC_SL1500.jpg" alt="Michael Kors Watch Detail" class="thumbnail" onclick="changeImage(this.src)">
+                    <img src="https://m.media-amazon.com/images/I/31sQlG3VOHL._AC_SL1500.jpg" alt="Michael Kors Watch Wrist View" class="thumbnail" onclick="changeImage(this.src)">
+                </div>
+            </div>
+            
+            <div class="product-info">
+                <h1 class="product-title">Michael Kors Oversized Slim Runway Men's Watch</h1>
+                <div class="product-price">
+                    <span>$168.00</span>
+                    <span class="original-price">$225.00</span>
+                </div>
+                <div class="rating">
+                    <div class="stars">★★★★★</div>
+                    <span>4.7 (11,870 ratings)</span>
+                </div>
+                <div class="product-description">
+                    <p>The black IP Michael Kors Slim Runway watch is polished perfection. A classic three-link bracelet and monochromatic sunray dial with stick indexes add up to a wear-with-everything timepiece that dresses up and down with ease.</p>
+                </div>
+                <ul class="feature-list">
+                    <li>Round 44mm stainless steel case with a black dial</li>
+                    <li>Mineral crystal face resists scratches</li>
+                    <li>Black stainless steel bracelet band (22mm width)</li>
+                    <li>Quartz movement with three-hand analog display</li>
+                    <li>Water resistant up to 50m (165ft)</li>
+                </ul>
+                <div class="color-options">
+                    <p class="color-title">Available Colors:</p>
+                    <div class="color-selector">
+                        <div class="color-option black selected" title="Black"></div>
+                        <div class="color-option gold" title="Gold"></div>
+                        <div class="color-option silver" title="Silver"></div>
+                        <div class="color-option gunmetal" title="Gunmetal"></div>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">Add to Cart</button>
+                    <button class="btn btn-secondary">Add to Wishlist</button>
+                </div>
+                <p>100+ bought in past month</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Premium Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⌚</div>
+                    <h3 class="feature-title">Elegant Design</h3>
+                    <p>Classic three-link bracelet and monochromatic sunray dial with stick indexes for a timeless look.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Durable Construction</h3>
+                    <p>Stainless steel case and mineral crystal face that resists scratches for long-lasting wear.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💧</div>
+                    <h3 class="feature-title">Water Resistant</h3>
+                    <p>Water resistant up to 50m (165ft), making it suitable for swimming in shallow water.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                    <h3 class="feature-title">Precision Movement</h3>
+                    <p>Reliable quartz movement with three-hand analog display for accurate timekeeping.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="review-stats">
+                <div class="overall-rating">
+                    <div class="rating-number">4.7</div>
+                    <div class="stars">★★★★★</div>
+                    <p>Based on 11,870 ratings</p>
+                </div>
+                <div class="rating-chart">
+                    <div class="rating-bar">
+                        <span class="rating-label">5 ★</span>
+                        <div class="rating-progress">
+                            <div class="rating-fill" style="width: 86%"></div>
+                        </div>
+                        <span class="rating-percent">86%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">4 ★</span>
+                        <div class="rating-progress">
+                            <div class="rating-fill" style="width: 8%"></div>
+                        </div>
+                        <span class="rating-percent">8%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">3 ★</span>
+                        <div class="rating-progress">
+                            <div class="rating-fill" style="width: 3%"></div>
+                        </div>
+                        <span class="rating-percent">3%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">2 ★</span>
+                        <div class="rating-progress">
+                            <div class="rating-fill" style="width: 1%"></div>
+                        </div>
+                        <span class="rating-percent">1%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">1 ★</span>
+                        <div class="rating-progress">
+                            <div class="rating-fill" style="width: 2%"></div>
+                        </div>
+                        <span class="rating-percent">2%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Nordia P.</span>
+                        <span class="review-date">August 16, 2025</span>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <h4 class="review-title">Classy and Unique</h4>
+                    <p>Listen! I love this and my man loooves it. I needed something cute but different and I think the black did that. It can go with very formal or casual looks. I even take a wear from it sometimes. It's too cute.</p>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">jeff</span>
+                        <span class="review-date">January 4, 2023</span>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <h4 class="review-title">Great dress watch, not for everyday use</h4>
+                    <p>I really like this watch it goes amazingly with any suit and has a great build quality. Not something I wear for everyday use but an amazing dress watch which is what I bought it for.</p>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Axel</span>
+                        <span class="review-date">August 26, 2025</span>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <h4 class="review-title">Beautiful Watch</h4>
+                    <p>This watch is beautiful and a must have for any watch collector.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#" class="footer-link">About Us</a>
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#" class="footer-link">Contact Us</a>
+            </div>
+            <p>&copy; 2023 Michael Kors. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        function changeImage(src) {
+            document.getElementById('mainImage').src = src;
+        }
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const colorOptions = document.querySelectorAll('.color-option');
+            
+            colorOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    colorOptions.forEach(opt => opt.classList.remove('selected'));
+                    this.classList.add('selected');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
